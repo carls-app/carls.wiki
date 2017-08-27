@@ -1,1 +1,8 @@
-hmm
+- 144880e – add a global fetchXml function
+- add sayleshill.xyz's bus schedules to redux
+- store the current time in redux, updated every 10 seconds
+- disable redux-logger in production
+- add EcoTrans to Other Modes list
+- store the SIS balances loading state in redux
+- hide end times on zero-length events
+- mark contact images as non-required
