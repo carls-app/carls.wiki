@@ -1,4 +1,4 @@
-- 144880e – add a global fetchXml function
+- [144880e](https://github.com/carls-app/carls/commit/144880e205cc7ca28010f90180a6e9ee960cca9d) – add a global fetchXml function
 - add sayleshill.xyz's bus schedules to redux
 - store the current time in redux, updated every 10 seconds
 - disable redux-logger in production
