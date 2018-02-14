@@ -1,7 +1,17 @@
+## Weather
 * [Weather](http://weather.carleton.edu/weather.xml)
+
+## Mapping
 * [AR Map](https://github.com/bencochran/gnarus)
+
+## Sustainability
 * [RN Energy App](https://github.com/phillipsl0/carleton-energy-app/)
 * [Energy Reports](https://github.com/harrisca/carletonenergy/blob/master/CarletonEnergyApp/app/src/Notes)
+
+## Student Life
 * [NSW Android](https://github.com/sgrinich/Carleton-NSW-Android)
 * [NSW iOS](https://github.com/sgrinich/Carleton-NSW-iOS)
+
+## Majors and Courses
 * [Course schedule maker](https://github.com/sonimore/CourseSchedulesApp)
+* [Majors webapp](https://github.com/childv/carl-majors-web-app)
