@@ -7,6 +7,7 @@
 
 ## Sustainability
 * [RN Energy App](https://github.com/phillipsl0/carleton-energy-app/)
+* [Old iOS Energy App](https://github.com/flodinl/CarlEnergy)
 * [Energy Reports](https://github.com/harrisca/carletonenergy/blob/master/CarletonEnergyApp/app/src/Notes)
 
 ## Student Life
