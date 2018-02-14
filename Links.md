@@ -16,3 +16,4 @@
 ## Majors and Courses
 * [Course schedule maker](https://github.com/sonimore/CourseSchedulesApp)
 * [Majors webapp](https://github.com/childv/carl-majors-web-app)
+* [Career visualizer](https://github.com/knipec/CarlCareerVis)
