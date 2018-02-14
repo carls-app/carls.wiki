@@ -1,0 +1,6 @@
+* [Weather](http://weather.carleton.edu/weather.xml)
+* [AR Map](https://github.com/bencochran/gnarus)
+* [RN Energy App](https://github.com/phillipsl0/carleton-energy-app/)
+* [Energy Reports](https://github.com/harrisca/carletonenergy/blob/master/CarletonEnergyApp/app/src/Notes)
+* [NSW Android](https://github.com/sgrinich/Carleton-NSW-Android)
+* [NSW iOS](https://github.com/sgrinich/Carleton-NSW-iOS)
