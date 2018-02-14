@@ -3,6 +3,7 @@
 
 ## Mapping
 * [AR Map](https://github.com/bencochran/gnarus)
+* [Campus Beacons](https://github.com/simonbilskyrollins/Carleton-Beacons/)
 
 ## Sustainability
 * [RN Energy App](https://github.com/phillipsl0/carleton-energy-app/)
