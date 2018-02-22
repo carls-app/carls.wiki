@@ -15,7 +15,7 @@
 ## Student Life
 * [NSW Android](https://github.com/sgrinich/Carleton-NSW-Android)
 * [NSW iOS](https://github.com/sgrinich/Carleton-NSW-iOS)
-
+* [Sympamatic mailing lists](https://github.com/nspin/sympamatic)
 ## Majors and Courses
 * [Course schedule maker](https://github.com/sonimore/CourseSchedulesApp)
 * [Majors webapp](https://github.com/childv/carl-majors-web-app)
